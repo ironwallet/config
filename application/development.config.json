@@ -9,6 +9,7 @@
 		"enableIwbBalances": true,
 		"enableSwap": true,
 		"enableNotificationCenter": true,
+		"enableDeviceSignature": true,
 		"rateAppReminderInterval": 20,
 		"stableVersion": {
 			"major": 1,
@@ -52,13 +53,11 @@
 					],
 					"supportedBuyProviders": [
 						"transak",
-						"paybis",
 						"gatefi",
 						"moonpay"
 					],
 					"supportedSellProviders": [
 						"transak",
-						"paybis",
 						"gatefi",
 						"moonpay"
 					]
@@ -81,13 +80,11 @@
 					],
 					"supportedBuyProviders": [
 						"transak",
-						"paybis",
 						"gatefi",
 						"moonpay"
 					],
 					"supportedSellProviders": [
 						"transak",
-						"paybis",
 						"gatefi",
 						"moonpay"
 					]
