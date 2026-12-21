@@ -52,12 +52,10 @@
 						"LIE"
 					],
 					"supportedBuyProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					],
 					"supportedSellProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					]
@@ -79,12 +77,10 @@
 						"LIE"
 					],
 					"supportedBuyProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					],
 					"supportedSellProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					]

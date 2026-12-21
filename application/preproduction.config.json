@@ -51,12 +51,10 @@
 						"CRI"
 					],
 					"supportedBuyProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					],
 					"supportedSellProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					]
@@ -80,12 +78,10 @@
 						"CRI"
 					],
 					"supportedBuyProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					],
 					"supportedSellProviders": [
-						"transak",
 						"gatefi",
 						"moonpay"
 					]
