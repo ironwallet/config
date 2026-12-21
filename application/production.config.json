@@ -7,6 +7,7 @@
 		"turnOnDAppsOnAndroid": false,
 		"enableSwap": true,
 		"enableNotificationCenter": true,
+		"enableDeviceSignature": true,
 		"rateAppReminderInterval": 2592000,
 		"stableVersion": {
 			"major": 1,
@@ -49,11 +50,9 @@
 						"LIE"
 					],
 					"supportedBuyProviders": [
-						"transak",
 						"moonpay"
 					],
 					"supportedSellProviders": [
-						"transak",
 						"moonpay"
 					]
 				},
@@ -74,11 +73,9 @@
 						"LIE"
 					],
 					"supportedBuyProviders": [
-						"transak",
 						"moonpay"
 					],
 					"supportedSellProviders": [
-						"transak",
 						"moonpay"
 					]
 				},
