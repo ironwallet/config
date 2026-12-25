@@ -1,7 +1,7 @@
 {
 	"application": {
 		"androidPackage": "com.ironwallet.pre",
-		"appStoreId": "1658782356",
+		"appStoreId": "6451146325",
 		"turnOnBuyOnIos": false,
 		"turnOnDAppsOnIos": true,
 		"turnOnDAppsOnAndroid": true,
@@ -16,8 +16,8 @@
 		},
 		"latestVersion": {
 			"major": 1,
-			"minor": 10,
-			"patch": 7
+			"minor": 17,
+			"patch": 0
 		},
 		"feeBannerTokenIds": [
 			"tron"
