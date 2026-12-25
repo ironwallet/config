@@ -11,8 +11,8 @@
 		"rateAppReminderInterval": 1800,
 		"stableVersion": {
 			"major": 1,
-			"minor": 9,
-			"patch": 7
+			"minor": 17,
+			"patch": 0
 		},
 		"latestVersion": {
 			"major": 1,
